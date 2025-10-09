@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+.Python
+venv/
+env/
+
+# 调试文件
+debug_*.html
+debug_*.png
+selenium_screenshot.png
+selenium_page_source.html
+page_source.html
+
+# macOS
+.DS_Store
+
+# Jupyter
+.ipynb_checkpoints
+
