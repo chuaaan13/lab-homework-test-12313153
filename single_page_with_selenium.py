@@ -1,5 +1,5 @@
 """
-使用 Selenium 模拟浏览器获取文章信息（简化版）
+使用 Selenium 模拟浏览器获取文章信息
 需要先安装: pip install selenium webdriver-manager
 """
 
